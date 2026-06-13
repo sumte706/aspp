@@ -1,0 +1,544 @@
+<!--table>
+<tr>
+<th>Header 1</th>
+<th>Header 2</th>
+</tr>
+<tr>
+<td>Cell 1</td>
+<td>Cell 5
+    
+</td>
+</tr>
+<tr>
+<td>Cell 3</td>
+<td>cell 4</td>
+</tr>
+</table>
+
+<table style="width:100%">
+<caption align="top">Monthly saving</caption>
+<tr>
+<th>Month</th>
+<th>saving</th>
+</tr>
+<td>January</td>
+<td>$100</td>
+</tr>
+<tr>
+<td>February</td>
+<td>$50</td>
+</tr>
+</table>
+
+<table border=1>
+<tr><!doctype html>
+<html>
+<head>
+<th>Header 1</th>
+<th>Header 2</th>
+</tr>
+<tr>
+<td>Cell 1</td>
+</tr>
+<tr>
+<td>cell 3</td>
+<td>cell 4</td>
+</tr>
+</table>
+
+<html>
+<body>
+<p>Table without cellpadding</p>
+<table border=1>
+<tr>
+<th>Month</th>
+<th>Savings</th>
+</tr>
+<tr>
+<td>January</td>
+<td>$100</td>
+</tr>
+</table>
+</body>
+</html>
+
+<html>
+<body>
+<p>Table with cellpadding</p>
+<table border=1 cellpadding=20>
+<tr>
+<th>Month</th>
+<th>Savings</th>
+</tr>
+<tr>
+<td>January</td>
+<td>$100</td>
+</tr>
+</table>
+</body>
+</html>
+
+<html>
+<body>
+<p>Table without cellspacing:</p>
+<Table border=1>
+<tr>
+<th>Month</th>
+<th>Saving</th>
+</tr>
+<tr>
+<td>January</td>
+<td>$100</td>
+</tr>
+</table>
+</body>
+</html>
+
+<html>
+<body>
+<p>Table with cellspacing</p>
+<table border=1 cellspacing=20> 
+<tr>
+<th>Monthly</th>
+<th>Savings</th>
+</tr>
+<tr>
+<td>January</td>
+<td>$100</td>
+</tr>
+</table>
+</body>
+</html>
+
+<html><body>
+<h1>Example of TD colspan attribute</h1>
+<table border="1">
+<tr> <th colspan="2">Sttudent Fees detail</th></tr>
+<tr>
+<th>Student</th>
+<th>Fees Amount</th>
+</tr>
+<td>Manish</td>
+<td>5000</td>
+</tr>
+<tr>
+<td>Puneet</td>
+<td>6000</td>
+</tr>
+<tr>
+<td colspan="2">Total:9000</td>
+</tr>
+</table></body></html>
+
+<html><body>
+<h1>Example of TD rowspan</h1>
+<Table border="1">
+<tr>
+<th>Student</th>
+<th>fees Amount</th>
+<th>Coarse Name</th>
+
+</tr>
+<tr>
+<td>Manish</td>
+<td>5000</td>
+<td rowspan="2">Java</td>
+</tr>
+<tr>
+<td>Puneet</td>
+<td>4000</td>
+</tr>
+</Table></body></html>
+
+<html>
+<body>
+<h2>checkBox</h2>
+<p>The <strong>input type="checkBox"</strong> defines a checkBox:</p>
+<form action="/action_page.php">
+<input type="checkbox" name="vehicle 1" value="Bike">I have a bike<br>
+<input type="checkbox" name="vehicle 2" value="Car">I have a car
+<br><br>
+<input type="submit">
+</form>
+</body>
+</html>
+
+<form>
+<label for="choose">Would you prefer a banana or cherry?</label>
+<br><input id="choose" name="i_like"required><br>
+<button>Submit</button>
+</form>
+
+<html>
+<body>
+<p>A form with a password field that must contain 6 or more character:</p>
+<form>
+Password: <br><input type="password" name="pw" pattern=".{6,}"
+title="Six or more characters"><br><br>
+<input type="submit">
+</form>
+</body>
+</html>
+
+<html><body>
+<p>A form with a password field that must contain 8 OR <br>more
+characters that are of at least one number, <br>and one uppercase
+and lowercase letter:</p>
+<form>
+Password
+<input type="password" name="pw" pattern="(?=.*\d)(?=.*[a-z])(?=.*
+[A-Z]).{8,}" title="must contain at least one number and one uppercaseand lowercase
+letter, and at least 8 or more character">
+<br><br>
+<input type="submit">
+</form>
+</body></html>
+
+<form>
+E-mail: <input type="Email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]\.[a-z]{2,}$">
+<br><br>
+<input type="Submit">
+</form>
+
+<html>
+<body>
+<h1>File upload</h1>
+<p>Show a file-select field which allows a file to be chosen for upload:</p>
+<form action="/action.php">
+Select a file: <input type="file" name="myfile"><br><br>
+<input type="Submit">
+</form>
+</body>
+</html>
+
+<html>
+<body>
+<h2>Submit button</h2>
+<p>The <strong>input type="submit"</strong> defines a button for
+submitting from data to a form-handler.</p>
+<form action="/action.asp">
+First name:<br>
+<input type="text" name="Firstname" value="Vinay"><br>
+Last name:<br>
+<input type="text" name="Lastname"  value="Mishra">
+<br><br>
+<input type="submit">
+</form>
+<p>If you click "submit", the form-data will be sent to a page called
+"/action.asp".</p>
+</body>
+</html>
+
+<html>
+<body>
+<h2>Reset button</h2>
+<p>Reset button that will reset all form value to their default values:</p>
+<form action="/action.asp">
+First Name:<input type="text" name="firstname" value="Surya"><br>
+Last Name:<input type="text" name="lastname" value="Mishra"><br><br>
+<input type="Submit" value="Submit">
+<input type="reset">
+</form>
+<p>If you change the input values and than click the "Reset" button,<br>
+the form-data will be Reset the default values.</p>
+</body>
+</html>
+
+<html>
+<head>
+<title>title of the document</title>
+</head>
+<body>
+<audio controls>
+<source src="C:\Users\GDCT4\Documents\video audio\Laal Pari 320Kbps  - PaagalWorld.Com.Se.mp3">
+</audio>
+</body>
+</html>
+
+<html>
+<body>
+<video controls>
+<source src="C:\Users\GDCT4\Documents\video audio\I Love My India - Pardes ft Shahrukh Khan_HD-(PagalWorld.video).mp4">
+</video>
+</body>
+</html>
+
+<html>
+<body>
+<ol type="1" start="1">
+<li>Coffee</li>
+<li>Tea</li>
+<ul type="circle">
+<li>Black Tea</li>
+<li>Green Tea</li>
+</ul>
+<li>Milk</li>
+</ol>
+</body>
+</html>
+
+<html>
+<head>
+<title>Polynomial Expression</title>
+</head>
+<body>
+<h1>a<sub>0</sub> +
+a<sub>1</sub>x +
+a<sub>2</sub>x<sup>2</sup> +
+a<sub>3</sub>x<sup>3</sup>
+</body>
+</html>
+<html>
+<body>
+<h1 style="color:green">This is a heading</h1>
+<p style="color:blue">This is a paragraph.</p>
+</body>
+</html>      
+
+<html>
+<head>
+<style>
+body{
+background-color:light-Green;
+font-size:20px;
+}
+h1{
+color:maroon;
+margin-left:10px;
+}
+</style>
+</head>
+<body>
+<h1>Internal style sheet</h1>
+<p>Internal styles are located at the top of each web page, before any of the
+content is listed. This is the  next best thing to external, because they'are
+easy to find, yet permit you to override an external style sheet - for that
+spacial page that want to be an individualist.</p>
+</body>
+</html>
+
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="mySheet.css">
+</head>
+<body>
+
+<h1>Internal style sheet</h1>
+<p>Internal styles are located at the top of each web page, before any of the
+content is listed. This is the  next best thing to external, because they'are
+easy to find, yet permit you to override an external style sheet - for that
+spacial page that want to be an individualist.</p>
+</body>
+</html>
+
+<html>
+<head>
+<style>
+*{
+color:Green;
+font-size:20px;
+}
+</style>
+</head>
+<body>
+<h2>Universal selector</h2>
+<p>This style will be applied on every paragraph.</p>
+<p id="para 1">Second paragraph</p>
+<p>and third paragraph</p>
+</body>
+</html>
+
+<html>
+<head>
+<style>
+#id1{
+color:red;
+text-align:center;
+}
+</style>
+</head>
+<body>
+<p id="id1">ID Selector</p>
+<p>This paragraph is not Affected.</p>
+<p id="id1">This paragraph is Affected.</p>
+</body>
+</html>
+
+<html>
+<head>
+<style>
+p{
+text-align:center;
+color:red;
+}
+h1{
+color:blue;
+text-align:center;
+}
+</style>
+</head>
+<body>
+<h1>Tag selector</h1>
+<p>Every paragraph will be Affected by the style</p>
+<p>welcome</p>
+<h1>Every heading element<br> willbe Affected by the style</h1>
+</body>
+</html>
+
+<html>
+<head>
+<title>Class selector</title>
+<style type="text/css">
+.abc{
+color:red;
+text-align:center;
+}
+</style>
+</head>
+<body>
+<h1 class="abc">This is Heading</h1>
+<p class="abc">First paragraph</p>
+<p class="abc">Second paragraph</p>
+</body>
+</html>
+
+<html>
+<head>
+<title>Class selector</title>
+<style type="text/css">
+.abc{
+color:red;
+text-align:center;
+}
+</style>
+</head>
+<body>
+<h1>The headingis not affected.</h1>
+<p class="abc">This paragraphis in red color and center align.</p>
+</body>
+</html>
+
+<html>
+<head>
+<style>
+ol.li{color:red;}
+</style>
+</head>
+<body>
+<ol>
+<li>Databases</li>
+<ul>
+<li>Oracle/PLSQL</li>
+<li>SQL</li>
+</ul>
+<li>ASP.Net</li>
+<li>Java</li>
+</ol>
+</body>
+</html>
+
+<html>
+<head>
+<title>Registration Form </title>
+</head>
+<body>
+<h1>Registration Form</h1>
+<form>
+Name:<input type="text"><br><br>
+Email:<input type="Email"><br><br>
+Password:<input type="Password"><br><br>
+Gender:<input type="radio" name="gen" value="M">Male
+<input type="radio" name="gen" value="F">Female
+<input type="radio" name="gen" value="O">Others
+<br><br>
+<Select>
+<option>Select Country</option>
+<option>Indian</option>
+<option>Pakistan</option>
+<option>Nepal</option>
+<option>USA</option>
+<option>Bangladesh</option>
+</Select>
+<br><br>
+<input type="Submit" name="Submit">
+<input type="reset" name="Reset">
+</form>
+</body>
+</html>
+
+<html>
+<head>
+<title>Welcome</title>
+<style>
+/*Normal state of the text*/
+.welcome-text{
+text-align:center;
+font-size:50px;
+font-weight:bold;
+text-decoration:underline;
+color:darkblue;
+}
+/*Hover state:change color when mouse point to it */
+.welcome-text:hover{
+color:yellow;
+}
+</style>
+</head>
+<body>
+<h1 class="welcome-text">Welcome</h1>
+</body>
+</html>
+
+<html>
+<head>
+<title>Question 1</title>
+</head>
+<body>
+<p id="para">Original Text</p>
+<button onclick="change()">Change Text</button>
+<script>
+function change(){
+document.getElementByld('para').innerHTML ="suman singh";
+}
+</script>
+</body>
+</html>
+
+<html>
+<head>My webpage</head>
+<body>
+<h1>Welcome to My Webpage</h1>
+<p>
+Mera name <br>Aman</br> hai aur main ek <i>Web developer</i> banna chahta hun.
+Mujhe nayi technologies ke baare mein seekhna bahut pasand hai.
+</p>
+<p>
+Main abhi HTML seekh raha hoon. Yeh meri pehli <u>welcome webpage</u>hai.
+ Main<b><i>coding</i></b> mein apna career banana chahta hu aur mehnat kar
+ raha hu.
+ </p>
+ </body>
+ </html>
+ -->
+<html>
+
+<head>
+    <title>Question 2</title>
+    <style>
+        /* Ye universal selector har element par yellow background
+ aur blue border laga dega */
+        * {
+            background: yellow;
+            border: 3px solid blue;
+        }
+    </style>
+</head>
+</body>
+<p>I am para 1</p>
+<h1>I am heading</h1>
+<h2>Heading</h2>
+<p>Para 2</p>
+<span>I am span</p>
+    </body>
+
+</html>
